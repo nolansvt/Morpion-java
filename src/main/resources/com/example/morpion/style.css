@@ -1,0 +1,112 @@
+.accueil-root {
+    -fx-background-image: url("/image/background_menu.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+}
+
+.label {
+    -fx-font-family: "Orbitron";
+}
+
+.button {
+    -fx-font-size: 14px;
+    -fx-font-family: "Orbitron";
+}
+
+
+.button:hover {
+    -fx-background-color: #E63946;
+    -fx-text-fill: #1A0000;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+
+#gridpane .button:hover {
+    -fx-text-fill: #F1FAEE;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+#gridpane .button {
+    -fx-font-size: 20px;
+    -fx-min-width: 80px;
+    -fx-min-height: 80px;
+    -fx-max-width: 80px;
+    -fx-max-height: 80px;
+    -fx-pref-width: 80px;
+    -fx-pref-height: 80px;
+}
+
+.radio-button .radio {
+    -fx-background-color: #5B0E0E;
+}
+
+
+.radio-button:selected .radio .dot {
+    -fx-background-color: #E63946;
+}
+
+
+.menu-bar .label {
+    -fx-text-fill: white;
+}
+
+
+.context-menu, .menu, .menu-bar {
+    -fx-background-color: #250000;
+}
+
+.menu:hover {
+    -fx-background-color: #3A0A0A;
+}
+
+.menu-item:focused {
+    -fx-background-color: #5B0E0E;
+}
+
+.table-view .label {
+    -fx-background-color: #2A0A0A;
+    -fx-text-fill: #F1FAEE;
+}
+
+.table-cell {
+    -fx-text-fill: #F1FAEE;
+    -fx-alignment: CENTER;
+
+}
+
+.text-area {
+    -fx-control-inner-background: #5B0E0E;
+    -fx-text-fill: #F1FAEE;
+    -fx-highlight-fill: #E63946;
+    -fx-highlight-text-fill: #1A0000;
+    -fx-font-family: "Consolas";
+}
+
+.scroll-pane {
+    -fx-background: #5B0E0E;
+    -fx-background-color: #5B0E0E;
+}
+
+.scroll-bar {
+    -fx-background-color: #5B0E0E;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #E63946;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #3A0A0A;
+}
